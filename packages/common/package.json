@@ -1,0 +1,22 @@
+{
+  "name": "@repo/common",
+  "version": "0.0.0",
+  "private": true,
+  "type": "commonjs",
+  "exports": {
+    "./request": "./request.ts",
+    "./custom": "./custom.d.ts",
+    "./response": "./response.ts",
+    "./zod/input_file":"./zod/input_file.ts",
+    "./zod/input_text":"./zod/input_text.ts",
+    "./zod/input_url":"./zod/input_url.ts",
+    "./zod/input_form": "./zod/input_form.ts",
+    "./zod/chat": "./zod/chat.ts"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}
